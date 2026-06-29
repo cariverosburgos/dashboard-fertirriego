@@ -1,0 +1,6 @@
+cultivo,nutriente,extraccion_kg_ton_elemento,factor_conversion,unidad_fertilizante,extraccion_kg_ton_uf
+Pepino ensalada (Cucumis sativus L.),N,3.3,1,N,3.3
+Pepino ensalada (Cucumis sativus L.),P,0.34,2.29,P2O5,0.7786000000000001
+Pepino ensalada (Cucumis sativus L.),K,4.08,1.2,K2O,4.896
+Pepino ensalada (Cucumis sativus L.),Ca,0.84,1.4,CaO,1.176
+Pepino ensalada (Cucumis sativus L.),Mg,1.52,1.66,MgO,2.5232

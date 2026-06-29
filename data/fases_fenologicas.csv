@@ -1,0 +1,5 @@
+cultivo,variedad,fase,periodo_dias,frac_N,frac_P2O5,frac_K2O,frac_CaO,frac_MgO
+Pepino ensalada (Cucumis sativus L.),Kalunga (Casa comercial Enza Zaden).,Desarrollo vegetativo,30,0.25,0.35,0.15,0.15,0.2
+Pepino ensalada (Cucumis sativus L.),Kalunga (Casa comercial Enza Zaden).,Floración y cuajado,40,0.25,0.3,0.25,0.2,0.25
+Pepino ensalada (Cucumis sativus L.),Kalunga (Casa comercial Enza Zaden).,Crecimiento y engorde de fruto,45,0.35,0.25,0.45,0.45,0.4
+Pepino ensalada (Cucumis sativus L.),Kalunga (Casa comercial Enza Zaden).,Maduración y cosecha,60,0.15,0.1,0.15,0.2,0.15
